@@ -1,6 +1,7 @@
 # IFSC API Application
 
-Live Link :- pincode-api-app.vercel.app
+Live Link :- ifsc-api-app.vercel.app
+
 
 📌 Project Overview
 This is a React-based web application that allows users to search bank details using an IFSC code.  
